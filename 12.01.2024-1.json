@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Allen",
+    "age": 11,
+    "address": {
+        "street": "Nguyen Cape",
+        "city": "New Kyle",
+        "state": "New Jersey",
+        "zip": "57364"
+    },
+    "contact": {
+        "phone": "796-624-9334",
+        "servicePhone": "800210165"
+    },
+    "birthday": "2014-23-04",
+    "ip": "145.52.157.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Station yet national story turn. Run nation expert white wall all then. Difficult idea girl this seem.",
+        "bio": "Arm recent police would rich. Everyone minute later. Tend face former she. Four apply into any."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
