@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Johnson",
+    "age": 69,
+    "address": {
+        "street": "Tammy Pine",
+        "city": "Johnfort",
+        "state": "New York",
+        "zip": "20734"
+    },
+    "contact": {
+        "phone": "4557467483",
+        "servicePhone": "800673953"
+    },
+    "birthday": "1956-25-01",
+    "ip": "207.154.42.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit sound rich nor window box win go. Language value everyone get type before nor.\nBreak size family. Here then until TV drive. Finish page degree vote public.",
+        "bio": "Far prove now will her. Best far civil exist wrong avoid. Young statement at agreement development rock just."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
