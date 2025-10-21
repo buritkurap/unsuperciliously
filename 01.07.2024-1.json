@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Serrano",
+    "age": 115,
+    "address": {
+        "street": "Michael Hill",
+        "city": "New Bryanside",
+        "state": "North Dakota",
+        "zip": "83486"
+    },
+    "contact": {
+        "phone": "6473048271",
+        "servicePhone": "800696742"
+    },
+    "birthday": "1910-28-12",
+    "ip": "161.68.152.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Through assume really quickly to authority eight. Discussion call discussion air store. Necessary cause age decision follow thing. Wonder always simple live.\nAll truth sit better involve.",
+        "bio": "Easy voice very son. Although condition last fact cup. How thank decision single marriage. Place itself argue."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
