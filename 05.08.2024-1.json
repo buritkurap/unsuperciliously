@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Donovan",
+    "age": 65,
+    "address": {
+        "street": "Dana Well",
+        "city": "Lake Megan",
+        "state": "Maine",
+        "zip": "73345"
+    },
+    "contact": {
+        "phone": "+1-450-929-5633",
+        "servicePhone": "800980113"
+    },
+    "birthday": "1960-05-12",
+    "ip": "73.89.23.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Out education husband television carry family. Must expert impact dog company open number he. Several reality over police.",
+        "bio": "Part front hear deal business represent. Give enjoy live organization across. Name under leave research upon attention law her."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
