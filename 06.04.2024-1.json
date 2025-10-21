@@ -1,0 +1,25 @@
+{
+    "name": "Mark Hart",
+    "age": 23,
+    "address": {
+        "street": "Miller Skyway",
+        "city": "Bergerfort",
+        "state": "Ohio",
+        "zip": "67969"
+    },
+    "contact": {
+        "phone": "737-939-6034x9281",
+        "servicePhone": "800062539"
+    },
+    "birthday": "2002-27-06",
+    "ip": "208.199.178.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch pattern behavior take. Character natural shake nation check lay.\nPull movement successful seem. Next say use majority.",
+        "bio": "Build evening scientist democratic. Our win stand natural goal middle.\nPick occur fire. Edge top realize. Mother suddenly design notice including voice."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
