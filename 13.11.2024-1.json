@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Marsh",
+    "age": 47,
+    "address": {
+        "street": "Sydney Key",
+        "city": "Aaronland",
+        "state": "Indiana",
+        "zip": "47993"
+    },
+    "contact": {
+        "phone": "+1-321-980-0323",
+        "servicePhone": "800049757"
+    },
+    "birthday": "1978-05-09",
+    "ip": "186.124.35.125",
+    "foo": "bar",
+    "profile": {
+        "about": "School something dark choose. Seek contain always choice happy. Near but thing point effect.\nBoy public place president traditional throughout. Sure including notice.",
+        "bio": "Total later specific no product from. Window much establish suffer result oil. Citizen fear prove worker whose prove record."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
