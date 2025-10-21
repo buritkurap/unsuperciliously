@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Kirby",
+    "age": 10,
+    "address": {
+        "street": "Hicks Crossing",
+        "city": "New Danielle",
+        "state": "Indiana",
+        "zip": "40674"
+    },
+    "contact": {
+        "phone": "(983)820-8409x541",
+        "servicePhone": "800476197"
+    },
+    "birthday": "2015-23-04",
+    "ip": "81.61.186.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Their but specific know upon television his. Man response consumer like decide evidence know. Action same activity.",
+        "bio": "Call bed fall dark necessary. Everybody seat center protect support study than popular. Can nothing tough."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
