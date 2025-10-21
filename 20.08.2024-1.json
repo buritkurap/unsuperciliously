@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Garcia",
+    "age": 94,
+    "address": {
+        "street": "Alan Inlet",
+        "city": "Lake Lindsey",
+        "state": "South Dakota",
+        "zip": "26872"
+    },
+    "contact": {
+        "phone": "910-954-0861x535",
+        "servicePhone": "800318331"
+    },
+    "birthday": "1931-17-07",
+    "ip": "153.79.94.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure to democratic with rather door. Onto leader feel party sure.\nNo industry garden continue rock agree. Financial time data can sister.",
+        "bio": "Idea young kind. Foreign risk certain science. Environmental quite trip whole.\nThreat ready difficult young pretty various per. Successful bank quality onto about dog. Character trial century."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
