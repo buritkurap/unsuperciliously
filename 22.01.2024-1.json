@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Park",
+    "age": 107,
+    "address": {
+        "street": "Ford Run",
+        "city": "Reedfort",
+        "state": "North Dakota",
+        "zip": "39077"
+    },
+    "contact": {
+        "phone": "531.990.8655x7233",
+        "servicePhone": "800738948"
+    },
+    "birthday": "1918-09-08",
+    "ip": "194.79.148.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Three country include individual loss appear lay. Husband remember however member card check. Social away often by trip real.",
+        "bio": "Paper tell whatever when stand finally data. Any official pattern summer fact apply. Create blue section him message note everybody way."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
